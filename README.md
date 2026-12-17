@@ -26,10 +26,3 @@ Feel free to check out my page. My pinned repos are my favorite projects or the 
 
 
 [![wakatime](https://wakatime.com/badge/user/35c755da-7226-42ef-89f9-892c03fbcf7e.svg?style=for-the-badge)](https://wakatime.com/@35c755da-7226-42ef-89f9-892c03fbcf7e)
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
